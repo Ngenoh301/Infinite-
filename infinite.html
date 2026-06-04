@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Catering Services | Kericho</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f5f5;
+    color:#222;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    background:#0f172a;
+    padding:18px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#f59e0b;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#f59e0b;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url('https://images.pexels.com/photos/5638732/pexels-photo-5638732.jpeg');
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 6%;
+    color:white;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:20px;
+    line-height:1.1;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:16px 40px;
+    background:#f59e0b;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* GENERAL */
+
+section{
+    padding:80px 6%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#0f172a;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-box{
+    background:white;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.service-box:hover{
+    transform:translateY(-8px);
+}
+
+.service-box h3{
+    color:#f59e0b;
+    margin-bottom:15px;
+}
+
+/* LOCATION */
+
+.location{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+.location h2{
+    color:#f59e0b;
+    margin-bottom:15px;
+    font-size:40px;
+}
+
+.location p{
+    line-height:1.8;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:18px;
+}
+
+.gallery img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.03);
+}
+
+/* CONTACT */
+
+.contact-box{
+    background:white;
+    max-width:850px;
+    margin:auto;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    line-height:2;
+}
+
+.contact-box a{
+    color:#f59e0b;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* BOOKING */
+
+.booking-form{
+    background:white;
+    max-width:850px;
+    margin:auto;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+}
+
+.booking-form button{
+    width:100%;
+    padding:16px;
+    background:#25D366;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:65px;
+    height:65px;
+    background:#25D366;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+nav{
+    display:none;
+}
+
+.section-title h2{
+    font-size:34px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">INFINITE</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+<a href="#booking">Booking</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Infinite Catering Services</h1>
+
+<p>
+Premium catering company based in Kericho offering luxury food services
+for weddings, funerals, birthdays, graduations, corporate events,
+private parties and outdoor celebrations.
+</p>
+
+<a href="#booking" class="btn">Book Catering</a>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="section-title">
+<h2>Our Services</h2>
+</div>
+
+<div class="services">
+
+<div class="service-box">
+<h3>Wedding Catering</h3>
+<p>Elegant catering services for wedding ceremonies and receptions.</p>
+</div>
+
+<div class="service-box">
+<h3>Funeral Catering</h3>
+<p>Professional and respectful catering for memorial gatherings.</p>
+</div>
+
+<div class="service-box">
+<h3>Corporate Events</h3>
+<p>Office meetings, conferences and company event catering.</p>
+</div>
+
+<div class="service-box">
+<h3>Birthday Parties</h3>
+<p>Quality meals, drinks and snacks for celebrations.</p>
+</div>
+
+<div class="service-box">
+<h3>Outdoor Catering</h3>
+<p>Complete catering setup for outdoor functions and events.</p>
+</div>
+
+<div class="service-box">
+<h3>Chef Hiring</h3>
+<p>Professional chefs available for all types of events.</p>
+</div>
+
+<div class="service-box">
+<h3>Meal Delivery</h3>
+<p>Fresh meals delivered to homes, offices and institutions.</p>
+</div>
+
+<div class="service-box">
+<h3>Event Planning</h3>
+<p>Professional hospitality and event management services.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section class="location">
+
+<h2>Located In Kericho</h2>
+
+<p>
+Infinite Catering Services proudly serves clients across Kericho
+and nearby regions with exceptional food and hospitality services.
+</p>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<div class="section-title">
+<h2>Gallery</h2>
+</div>
+
+<div class="gallery">
+
+<img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg">
+
+<img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg">
+
+<img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg">
+
+<img src="https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg">
+
+<img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg">
+
+<img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg">
+
+<img src="https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg">
+
+<img src="https://images.pexels.com/photos/9315/menu-restaurant-vintage-table.jpg">
+
+<img src="https://images.pexels.com/photos/169190/pexels-photo-169190.jpeg">
+
+<img src="https://images.pexels.com/photos/265920/pexels-photo-265920.jpeg">
+
+<img src="https://images.pexels.com/photos/2747449/pexels-photo-2747449.jpeg">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+</div>
+
+<div class="contact-box">
+
+<h3 style="margin-bottom:20px;">Need Help?</h3>
+
+<p>
+<strong>Help Line:</strong><br>
+<a href="tel:0779026210">0779026210</a>
+</p>
+
+<p>
+<strong>WhatsApp:</strong><br>
+<a href="https://wa.me/254779026210">
+Chat on WhatsApp
+</a>
+</p>
+
+<p>
+Available 24/7 for bookings and catering inquiries.
+</p>
+
+</div>
+
+</section>
+
+<!-- BOOKING -->
+
+<section id="booking">
+
+<div class="section-title">
+<h2>Book Catering Service</h2>
+</div>
+
+<div class="booking-form">
+
+<form id="bookingForm">
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<select id="service" required>
+<option value="">Select Service</option>
+<option>Wedding Catering</option>
+<option>Funeral Catering</option>
+<option>Corporate Events</option>
+<option>Birthday Parties</option>
+<option>Outdoor Catering</option>
+<option>Meal Delivery</option>
+<option>Chef Hiring</option>
+</select>
+
+<textarea id="message" rows="6" placeholder="Describe Your Event"></textarea>
+
+<button type="submit">Book Through WhatsApp</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Infinite Catering Services | Kericho, Kenya</p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+
+<a class="whatsapp" href="https://wa.me/254779026210">💬</a>
+
+<!-- WHATSAPP BOOKING SCRIPT -->
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+let name = document.getElementById("name").value;
+let phone = document.getElementById("phone").value;
+let service = document.getElementById("service").value;
+let message = document.getElementById("message").value;
+
+let whatsappMessage =
+`Hello Infinite Catering Services,
+
+Name: ${name}
+Phone: ${phone}
+Service: ${service}
+
+Event Details:
+${message}`;
+
+let url =
+"https://wa.me/254779026210?text=" +
+encodeURIComponent(whatsappMessage);
+
+window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
